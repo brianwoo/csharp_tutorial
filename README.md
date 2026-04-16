@@ -6,3 +6,7 @@ dotnet run
 
 # Generate a new class
 dotnet new class -n MyClassName
+
+# Override the default dotnet sdk path, In Powershell:
+ $env:PATH = "C:\Users\brian.woo\Downloads\Programs\dotnet-sdk;" + $env:PATH
+ code
