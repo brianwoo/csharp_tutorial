@@ -1,3 +1,6 @@
+# Learn C#
+[FreeCodeCamp](https://www.youtube.com/watch?v=YrtFtdTTfv0)
+
 # Generate new project
 dotnet new console --use-program-main -o CSharpTutorial
 

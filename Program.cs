@@ -39,5 +39,23 @@ class Program
         Dicts dicts = new Dicts();
         dicts.DictsExample();
 
+        FunctionParameters fp = new FunctionParameters();
+        fp.OptionalParamsExample();
+
+        ExceptionHandling exceptionHandling = new ExceptionHandling();
+        exceptionHandling.ExceptionHandlingExample();
+
+        Structure structure = new Structure();
+        structure.StructureExample();
+
+        ClassPerson classPerson = new ClassPerson();
+        classPerson.Age = 30;
+        classPerson.Name = "John Doe";
+        classPerson.Address = "123 Main St";
+        // System.Console.WriteLine($"Class Person: Name: {classPerson.Name}, Age: {classPerson.Age}, Address: {classPerson.Address}");
+        System.Console.WriteLine($"Class Person ToString: {classPerson}");
+
+        ClassPerson classPerson2 = new ClassPerson("John Doe", 30);
+        System.Console.WriteLine($"Person and Person2 the same? {classPerson.Equals(classPerson2)}");
     }
 }
